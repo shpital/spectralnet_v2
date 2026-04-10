@@ -1,0 +1,14 @@
+name: "SpectralNet1D"
+in_channels: 1
+out_channels: 1
+hidden_channels: 64
+modes: 16
+num_steps: 8
+num_blocks: 2
+kernel_size: 3
+order: "S_circ_F"  # pure_spatial, pure_spectral, S_circ_F, F_circ_S
+activation: "gelu"
+rank: 0
+spatial_type: "simple"  # simple, structured_stencil, drift_diffusion, remizov
+constrain_lambda: false
+trajectory_damping: false

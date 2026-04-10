@@ -1,0 +1,5 @@
+name: "burgers_1d"
+path: "data/burgers_1d_128_nu0.01.pt"
+nx: 128
+nu: 0.01
+T: 1.0

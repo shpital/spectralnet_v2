@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# IDEs and Editors
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Hydra / Logging
+outputs/
+multirun/
+logs/
+*.log
+
+# Project-specific: generated data, results, plots
+data/
+results/
+plots/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Images / Plots (generated)
+*.png
+*.jpg
+*.jpeg
+*.pdf

@@ -1,0 +1,6 @@
+name: "darcy2d"
+path: "data/darcy_2d_full.npz"
+nx: 64
+ny: 64
+num_train: 1000
+num_test: 200

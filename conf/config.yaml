@@ -1,0 +1,12 @@
+defaults:
+  - model: main
+  - training: default
+  - dataset: burgers1d
+  - _self_
+
+name: "experiment"
+seed: 42
+device: "cuda"
+
+# Output directory for saving models and plots
+save_dir: "results/${name}"
